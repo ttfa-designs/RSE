@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Royal Seed Enterprise</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* CSS Variables */
+    :root {
+      --primary-color: #1e3a8a;
+      --secondary-color: #3b82f6;
+      --text-color:var(--primary-color);
+      --bg-light: #f9fafb;
+      --max-width: 1200px;
+      --spacing: 1.5rem;
+      --radius: 0.5rem;
+    }
+
+    /* Global Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Source Sans Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text-color);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+    .container {
+      width: 90%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: var(--spacing) 0;
+    }
+    h2, h3 {
+      color: var(--primary-color);
+      margin-bottom: 0.75rem;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('assets/about-bg.png') center/cover no-repeat;
+      position: relative;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content:right;
+      text-align: center;
+      color: white;
+      
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.4);
+    }
+    .hero h1 {
+      position: relative;
+      text-align: right;
+      font-size: 3rem;
+      color: white;
+      z-index: 1;
+      margin: 1px 20px;
+    }
+
+/* Company History Two-Column Layout */
+.history {
+  margin-top: calc(var(--spacing) * 2);
+}
+
+.history-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing);
+  align-items: center;
+}
+
+.history-text h2 {
+  margin-bottom: 1rem;
+}
+
+.history-text p {
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.history-image img {
+  width: 80%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+    /* Team Section */
+    .team {
+      margin-top: var(--spacing * 2);
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--spacing);
+    }
+    .team-member {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .team-member img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .team-member h4 {
+      margin: var(--spacing) 0 0.5rem;
+      font-weight: 600;
+    }
+    .team-member p {
+      font-size: 0.9rem;
+      padding: 0 1rem 1rem;
+    }
+    .cta-section { background: url('assets/whyUs-bg.png') center/cover no-repeat; color: #003366; text-align: center; padding: 4rem 1rem; }
+    .cta-section h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .cta-section p { font-size: 1.1rem; margin-bottom: 1.5rem; }
+    .cta-section .btn { display: inline-block; padding: 0.75rem 1.5rem; background-color: #0056b3; color: #fff; font-weight: 600; text-decoration: none; border-radius: 5px; transition: background 0.3s; }
+    .cta-section .btn:hover { background: #004494; }
+    /* Mobile Responsive (≤768px) */
+@media (max-width: 768px) {
+
+  /* Container padding tweak */
+  .container {
+    width: 95%;
+    padding: 1rem 0;
+  }
+
+  /* Hero adjustments */
+  .hero {
+    height: 40vh;
+    justify-content: center;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 2rem;
+    margin: 0 1rem;
+  }
+
+  /* History two-column → one-column */
+  .history-content {
+    display: block;
+  }
+  .history-text,
+  .history-image {
+    width: 100%;
+    text-align: center;
+  }
+  .history-image img {
+    width: 90%;
+    margin: 1rem auto;
+    display: block;
+  }
+
+  /* Team grid: full width cards */
+  .team-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* CTA section padding & font */
+  .cta-section {
+    padding: 2rem 1rem;
+  }
+  .cta-section h2 {
+    font-size: 1.5rem;
+  }
+  .cta-section p {
+    font-size: 1rem;
+  }
+
+  /* Footer columns → stacked */
+  .footer .row,
+  footer .container .row {
+    display: block;
+  }
+  .footer .col-md-4,
+  footer .col-md-4 {
+    width: 100%;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+}
+
+  </style>
+</head>
+<body>
+   <!--navbar-->
+  <div class="menu-icon"><img src="assets/menu.svg" alt="Menu"></div>
+  <nav class="navbar" id="navbar">
+        <div class="logo">
+            <a href="index.html">
+              <img src="assets/logo.svg" alt="Royal Seed Logo" class="logo-dark">
+              <img src="assets/logo_white.png" alt="Royal Seed Logo" class="logo-light">
+            </a>
+        </div>
+      <div class="navbar-menu">
+        <ul class="nav-links">
+          <li><a href="/index.html">Home</a></li>
+  <li class="services-dropdown">
+        <a href="/services.html">Services</a>
+        <div class="dropdown-content">
+          <a href="#/services.html#finance-sect">Financial Management</a>
+          <a href="/services.html#enterprise-sect">Enterprise and supplier development</a>
+          <a href="/services.html#learning-sect">Learning and development</a>
+          <a href="/services.html#training-sect">Training</a>
+          
+        </div>
+      </li>
+          <li><a href="/index.html#why">Why Choose Us</a></li>
+          <li><a href="/index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+  </nav>
+  <header class="hero">
+    <h1>Company Background</h1>
+  </header>
+  <main class="container">
+
+   <!-- Company History -->
+<section class="history">
+  <div class="history-content">
+    <!-- Left: Text -->
+    <div class="history-text">
+      <h2>Company Background</h2>
+             <p>
+      Royal Seed is a management consulting firm with a in depth background in business management, learning and development and financial management. Our team of professionals combines insights from different industries in order to provide with you solid business development advice in the areas of financial management and learning and development.  </p>
+
+      <p>
+      
+We are well versed in audit preparation, compliance and regulatory reporting. We have the deep industry knowledge, the capacity and the experience required to deliver an excellent quality accounting support and asset verification in line with MFMA, PFMA and GRAP. We are experts of internal audit standards for good governance and those that are expected to be in place by the Auditor General South Africa (AGSA). 
+<br>
+The senior partner and engagement manager designated to this task have worked very closely within the Auditor General environment on many clients. They are both qualified Chartered Accountants with many years of experience. 
+<br>
+Over the years of our existence, we have managed to build a strong team of Chartered Accountants, auditors and Finance professionals qualified in various areas of accounting, auditing, governance and compliance. 
+
+      </p>
+    </div>
+    <!-- Right: Image -->
+    <div class="history-image">
+      <img src="assets/about-side.png" alt="Our team collaborating in a boardroom" />
+    </div>
+  </div>
+</section>
+  </main>
+      <section class="cta-section">
+    <div class="container">
+      <h2>Need a custom solution?</h2>
+      <p>Let’s discuss how we can tailor our services to your unique goals.</p>
+      <a href="/index.html#contact" class="btn">Contact Us</a>
+    </div>
+  </section>
+  <footer class="bg-dark text-white pt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Royal Seeds</h4>
+          <p>Empowering growth through expert services.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Follow Us</h4>
+          <ul class="follow-us">
+            <li><a href="faceboom.com"><img src="assets/facebook.svg" alt="facebook"></a></li>
+            <li><a href="#linkedin.com" ><img src="assets/linkedin.svg" alt="linkedin"></a></li>
+            <li><a href="#twitter.com" ><img src="assets/twitter.svg" alt="twitter"></a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3" id="saica">
+             <a href="https://www.saica.org.za/"><img src="assets/saica.svg" alt= "saica logo"></a>
+        </div>
+        <div class="col-md-4 mb-3" id="contactInfo">
+          <h4 class="fw-bold">Contact Us</h4>
+          <p class="mb-1">317 Ruimte RD, Centurion, 0157</p>
+          <p class="mb-1">+27739939003 <br>+27120013101</p>
+          <p>info@theroyalseedsadvisory.com</p>
+        </div>
+      </div>
+      <div class="text-center py-3 small"> &copy; <span id="currentYear"></span> Royal Seeds. All rights reserved.</div>
+    <div class="text-right py-3 small">By TTFA Designs</div>   
+
+    </div>
+</footer>
+  <script src="scripts/htmlFetcher.js"></script>
+  <script>
+  // Navbar Scroll Effect
+  window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navbar');
+    const menuIcon = document.querySelector('.menu-icon');
+    
+    if (window.scrollY > 100) {
+      navbar.classList.add('scrolled');
+      if (menuIcon) {
+        menuIcon.classList.add('scrolled');
+      }
+    } else {
+      navbar.classList.remove('scrolled');
+      if (menuIcon) {
+        menuIcon.classList.remove('scrolled');
+      }
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuIcon = document.querySelector('.menu-icon');
+    const navbarMenu = document.querySelector('.navbar-menu');
+
+    menuIcon.addEventListener('click', () => {
+      navbarMenu.classList.toggle('active');
+    });
+  });
+</script>
+<script>
+  // Grabs the <span> and injects the current year
+  document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+ 
+</body>
+</html>

@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services - Royal Seed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+/* ====== CSS CUSTOM PROPERTIES ====== */
+:root {
+  /* Typography */
+  --font-primary: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Merriweather', Georgia, serif;
+  
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 600;
+  --font-weight-bold: 700;
+  
+  /* Colors */
+  --primary-color: #0056b3;
+  --primary-dark: #003d82;
+  --primary-light: #3478d1;
+  --accent-color: #2a91ff;
+  
+  /* Grays */
+  --gray-50: #f8f9fa;
+  --gray-100: #e9ecef;
+  --gray-200: #dee2e6;
+  --gray-300: #ced4da;
+  --gray-400: #adb5bd;
+  --gray-500: #6c757d;
+  --gray-600: #495057;
+  --gray-700: #343a40;
+  --gray-800: #212529;
+  --gray-900: #0d1117;
+  
+  /* Status Colors */
+  --success-color: #198754;
+  --warning-color: #fd7e14;
+  --error-color: #dc3545;
+  --info-color: #0dcaf0;
+  
+  /* Spacing */
+  --section-padding: 6rem;
+  --container-padding: 2rem;
+  
+  /* Border Radius */
+  --border-radius-sm: 0.5rem;
+  --border-radius: 0.75rem;
+  --border-radius-lg: 1rem;
+  --border-radius-xl: 1.5rem;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.15);
+  --shadow-primary: 0 8px 24px rgba(0, 86, 179, 0.3);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+/* ====== GLOBAL STYLES ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background: var(--gray-50);
+  color: var(--gray-800);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* ====== PAGE HEADER ====== */
+.page-header {
+  position: relative;
+  background: linear-gradient(135deg, rgba(0, 86, 179, 0.9), rgba(42, 145, 255, 0.8)),
+              url('assets/service-bg.png') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 8rem 1rem 6rem;
+  overflow: hidden;
+}
+
+.page-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  z-index: 1;
+}
+
+.page-header .container {
+  position: relative;
+  z-index: 2;
+}
+
+.page-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 1rem;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease-out 0.3s forwards;
+}
+
+.page-header p {
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  opacity: 0.95;
+  max-width: 600px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease-out 0.6s forwards;
+}
+
+/* ====== SERVICE SECTIONS ====== */
+.service-section {
+  position: relative;
+  padding: var(--section-padding) 0;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.service-section:nth-child(even) {
+  background: white;
+}
+
+.service-section:nth-child(odd) {
+  background: var(--gray-50);
+}
+
+/* Individual section backgrounds with overlays */
+.enterprise-section {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9)),
+              url('assets/whyUs-bg.png') center/cover no-repeat;
+}
+
+.learning-section {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9)),
+              url('assets/training-bg.png') center/cover no-repeat;
+}
+
+.training-section {
+  background: linear-gradient(135deg, rgba(255, 245, 230, 0.95), rgba(255, 250, 240, 0.9));
+}
+
+.financial-section {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 249, 250, 0.9)),
+              url('assets/finance-bg.png') center/cover no-repeat;
+}
+
+/* ====== SECTION TITLES ====== */
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: var(--font-weight-bold);
+  color: var(--primary-color);
+  margin-bottom: 3rem;
+  position: relative;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s ease-out 0.2s forwards;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  border-radius: 2px;
+}
+
+/* ====== SERVICE CONTENT ====== */
+.service-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease-out 0.4s forwards;
+}
+
+.service-content img {
+  width: 45%;
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition);
+}
+
+.service-content img:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.service-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-text p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--gray-600);
+  margin-bottom: 1.5rem;
+}
+
+.service-text h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--gray-800);
+  margin-bottom: 1rem;
+}
+
+/* ====== FINANCIAL SECTION LAYOUT ====== */
+.financial-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.financial-content {
+  flex: 1 1 65%;
+}
+
+.financial-image {
+  flex: 0 0 30%;
+  text-align: center;
+}
+
+.financial-image img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-lg);
+  transition: transform var(--transition);
+}
+
+.financial-image img:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* ====== SERVICE LISTS ====== */
+.service-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 1.5rem 0;
+}
+
+.service-list li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 0.75rem;
+  color: var(--gray-600);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.service-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--primary-color);
+  font-weight: var(--font-weight-bold);
+  font-size: 1.2rem;
+}
+
+/* ====== SERVICES GRID ====== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  padding: 2.5rem;
+  border-radius: var(--border-radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow);
+  transition: all var(--transition);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.6s ease-out forwards;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+  border-radius: var(--border-radius-xl) var(--border-radius-xl) 0 0;
+}
+
+.service-card:nth-child(1) { animation-delay: 0.6s; }
+.service-card:nth-child(2) { animation-delay: 0.8s; }
+.service-card:nth-child(3) { animation-delay: 1s; }
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lg);
+  background: rgba(255, 255, 255, 1);
+}
+
+.service-card .icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.service-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: var(--font-weight-bold);
+  margin-bottom: 1rem;
+  color: var(--gray-800);
+}
+
+.service-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--gray-600);
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: white;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  font-weight: var(--font-weight-medium);
+  font-size: 1rem;
+  transition: all var(--transition);
+  box-shadow: var(--shadow-primary);
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+  align-self: flex-start;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left var(--transition-slow);
+}
+
+.btn:hover::before {
+  left: 100%;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 86, 179, 0.4);
+}
+
+/* ====== CTA SECTION ====== */
+.cta-section {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)),
+              url('assets/whyUs-bg.png') center/cover no-repeat;
+  background-blend-mode: overlay;
+
+  text-align: center;
+  padding: 6rem 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 40% 60%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 60% 40%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  z-index: 1;
+}
+
+.cta-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.cta-section h2 {
+
+  margin-bottom: 1rem;
+}
+
+.cta-section .btn {
+
+  padding: 1rem 2.5rem;
+}
+
+
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 992px) {
+  :root {
+    --section-padding: 4rem;
+    --container-padding: 1.5rem;
+  }
+  
+  .service-content,
+  .financial-flex {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .service-content img,
+  .financial-image {
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 3rem;
+    --container-padding: 1rem;
+  }
+  
+  .page-header {
+    padding: 6rem 1rem 4rem;
+  }
+  
+  .service-card {
+    padding: 2rem;
+  }
+  
+  .service-card .icon {
+    font-size: 2.5rem;
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 576px) {
+  :root {
+    --section-padding: 2rem;
+  }
+  
+  .service-card {
+    padding: 1.5rem;
+  }
+  
+  .service-content {
+    gap: 1.5rem;
+  }
+  
+  .service-text p {
+    font-size: 1rem;
+  }
+}
+</style>
+<body>
+    <!-- Navbar -->
+<div class="menu-icon"><img src="assets/menu.svg" alt="Menu"></div>
+  <nav class="navbar" id="navbar">
+        <div class="logo">
+            <a href="index.html">
+              <img src="assets/logo.svg" alt="Royal Seed Logo" class="logo-dark">
+              <img src="assets/logo_white.png" alt="Royal Seed Logo" class="logo-light">
+            </a>
+        </div>
+      <div class="navbar-menu">
+        <ul class="nav-links">
+          <li><a href="/index.html">Home</a></li>
+  <li class="services-dropdown">
+        <a href="/services.html">Services</a>
+        <div class="dropdown-content">
+          <a href="#/services.html#finance-sect">Financial Management</a>
+          <a href="/services.html#enterprise-sect">Enterprise and supplier development</a>
+          <a href="/services.html#learning-sect">Learning and development</a>
+          <a href="/services.html#training-sect">Training</a>
+         
+        </div>
+      </li>
+          <li><a href="/index.html#why">Why Choose Us</a></li>
+          <li><a href="/index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+  </nav>
+   
+
+
+  <header class="page-header">
+    <div class="container">
+      <h1>Our Services</h1>
+      <p>Empowering businesses and individuals through expert-driven solutions</p>
+    </div>
+  </header>
+
+ <!-- Financial Management -->
+  <section id="financial-sect" class="financial-section service-section">
+    <div class="container">
+      <h2 class="section-title">Finance &amp; Accounting</h2>
+      <div class="financial-flex">
+        <div class="financial-content">
+          <h3>Financial Management Services</h3>
+          <p>Effective financial management is crucial to the success of any business. We, as Chartered Accountants (CA (SA)) and Associate General Accountants (AGA-SA), provide comprehensive finance management services to ensure your organization has access to accurate and timely financial information. Our finance management services include:</p>
+          <ul class="service-list">
+            <li>Development of processes and systems to optimize access to accurate and timely financial information</li>
+            <li>Optimization of financial controls</li>
+            <li>Cashflow analysis, budgeting, and forecasting</li>
+            <li>Preparation of financial statements (separate and consolidated) using IFRS or GRAP, using CaseWare and/or other financial reporting systems</li>
+            <li>Management reporting</li>
+            <li>Asset register development, reviews, and updating</li>
+            <li>Audit readiness: assisting organizations in preparing for regulatory audits and responding to audit queries</li>
+          </ul>
+
+          <h3>Taxation</h3>
+          <p>Compliance with taxation laws is a must for all organizations. Our team has vast experience in tax reporting and administration, including but not limited to the following:</p>
+          <ul class="service-list">
+            <li>Annual Income Tax Act reporting, including provisional returns</li>
+            <li>Monthly PAYE returns and annual reconciliation returns</li>
+            <li>Value Added Tax returns on specified timelines (monthly or bi‑monthly)</li>
+          </ul>
+          <p>In addition to tax administration, we offer:</p>
+          <ul class="service-list">
+            <li>Technical tax opinions</li>
+            <li>Tax planning</li>
+            <li>Filing of objections and disputes with the receiver of revenue and/or ombuds</li>
+          </ul>
+
+          <h3>Transaction Advisory &amp; Due Diligence Reviews</h3>
+          <p>We provide transaction advisory and due diligence reviews to help businesses make informed decisions and manage risks associated with mergers, acquisitions, and other transactions.</p>
+
+          <h3>Valuations</h3>
+          <p>Our team can assist with valuations, providing accurate and reliable assessments of the value of businesses and assets.</p>
+        </div>
+        <div class="financial-image">
+          <img src="assets/about-side.png" alt="Financial Management">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Enterprise & Supplier Development -->
+  <section id="enterprise-sect" class="enterprise-section service-section">
+    <div class="container">
+      <h2 class="section-title">Enterprise & Supplier Development</h2>
+      <div class="service-content">
+        <img src="assets/enterprise-development.png" alt="Enterprise Development">
+        <div class="service-text">
+        <p>
+        Our Enterprise & Supplier Development program goes beyond basic mentorship. We co-create growth roadmaps with emerging businesses, offering in-depth market research, operational best practices, and access to a network of industry partners. By embedding hands-on coaching and structured peer learning, we ensure that entrepreneurs build scalable processes, strengthen governance, and secure long-term procurement contracts. Together, we drive inclusive value chains that benefit both suppliers and established corporations.
+         </p>   
+      <a href="/index.html#contact" class="btn">Learn More</a>
+        </div>    
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Enterprise Growth</h3>
+          <p>Support for small businesses through mentorship and strategic planning.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-rocket"></i></div>
+          <h3>Supplier Integration</h3>
+          <p>We link emerging suppliers into viable, long-term value chains.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Market Analysis</h3>
+          <p>In-depth research and insights to position your business competitively.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Learning & Development -->
+  <section id="learning-sect" class="learning-section service-section">
+    <div class="container">
+      <h2 class="section-title">Learning & Development</h2>
+      <div class="service-content">
+        <img src="assets/Learning & Development.png" alt="Learning & Development">
+         <div class="service-text">
+            <p>
+                 In our Learning & Development arm, we design immersive, learner-centric programs that blend the latest in adult learning theory with digital and face-to-face modalities. From leadership academies to bespoke upskilling workshops, each curriculum is tailored to your organization's culture and goals. We leverage interactive simulations, micro-learning modules, and peer-coaching circles to embed new skills deeply and accelerate performance. Our focus is on measurable impact—improved productivity, stronger engagement, and a culture of continuous growth.
+            </p>        
+        <a href="/index.html#contact" class="btn">Get Started</a>
+        </div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-user-tie"></i></div>
+          <h3>Leadership Coaching</h3>
+          <p>Empowering leaders with tools and techniques to thrive in today's world.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Skills Development</h3>
+          <p>Building technical and soft skills to elevate team performance.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>E-Learning Modules</h3>
+          <p>Self-paced online courses with engaging multimedia content.</p>
+        </div>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- Training -->
+  <section id="training-sect" class="training-section service-section">
+    <div class="container">
+      <h2 class="section-title">Training</h2>
+      <div class="service-content">
+        <img src="assets/Training puzzle.png" alt="Training">
+        <div class="service-text">
+        <p>
+             Our practical Training solutions bridge the gap between theory and real-world application. We offer accredited certification courses alongside custom workshops that address your industry's unique challenges—whether it's advanced data analytics, lean operations, or customer-centric service excellence. Each session is led by seasoned practitioners and includes follow-up toolkits, peer discussion forums, and on-the-job assignments to ensure knowledge transfer sticks. Empower your teams with the confidence and competence to excel.
+        </p>       
+     <a href="/index.html#contact" class="btn">Contact Us</a>
+    </div>
+    </div>
+      
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-code"></i></div>
+          <h3>Technical Training</h3>
+          <p>Hands-on experience with real-world tools and technologies.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-certificate"></i></div>
+          <h3>Certification Courses</h3>
+          <p>Accredited learning pathways for professional recognition.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon"><i class="fas fa-handshake"></i></div>
+          <h3>Soft Skills Workshops</h3>
+          <p>Interactive sessions on communication, teamwork, and leadership.</p>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="cta-section service-section">
+    <div class="container">
+      <h2>Need a custom solution?</h2>
+      <p>Let's discuss how we can tailor our services to your unique goals.</p>
+      <a href="/index.html#contact" class="btn">Contact Us</a>
+    </div>
+  </section>
+  <footer class="bg-dark text-white pt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Royal Seeds</h4>
+          <p>Empowering growth through expert services.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Follow Us</h4>
+          <ul class="follow-us">
+            <li><a href="faceboom.com"><img src="assets/facebook.svg" alt="facebook"></a></li>
+            <li><a href="#linkedin.com" ><img src="assets/linkedin.svg" alt="linkedin"></a></li>
+            <li><a href="#twitter.com" ><img src="assets/twitter.svg" alt="twitter"></a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3" id="saica">
+             <a href="https://www.saica.org.za/"><img src="assets/saica.svg" alt= "saica logo"></a>
+        </div>
+        <div class="col-md-4 mb-3" id="contactInfo">
+          <h4 class="fw-bold">Contact Us</h4>
+          <p class="mb-1">317 Ruimte RD, Centurion, 0157</p>
+          <p class="mb-1">+27739939003 <br>+27120013101</p>
+          <p>info@theroyalseedsadvisory.com</p>
+        </div>
+      </div>
+      <div class="text-center py-3 small"> &copy; <span id="currentYear"></span> Royal Seeds. All rights reserved.</div>
+  <div class="text-right py-3 small">By TTFA Designs</div>   
+ </div>
+</footer>
+  <script src="scripts/htmlFetcher.js"></script>
+  <script>
+  // Navbar Scroll Effect
+  window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navbar');
+    const menuIcon = document.querySelector('.menu-icon');
+    
+    if (window.scrollY > 100) {
+      navbar.classList.add('scrolled');
+      if (menuIcon) {
+        menuIcon.classList.add('scrolled');
+      }
+    } else {
+      navbar.classList.remove('scrolled');
+      if (menuIcon) {
+        menuIcon.classList.remove('scrolled');
+      }
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuIcon = document.querySelector('.menu-icon');
+    const navbarMenu = document.querySelector('.navbar-menu');
+
+    menuIcon.addEventListener('click', () => {
+      navbarMenu.classList.toggle('active');
+    });
+  });
+</script>
+<script>
+  // Grabs the <span> and injects the current year
+  document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

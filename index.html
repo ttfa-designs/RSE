@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Royal Seeds - Growing Success Through Expert Consulting</title>
+  <meta name="description" content="Royal Seeds is a premier management consulting firm specializing in enterprise development, financial management, learning & development, and training solutions.">
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Smooth Scrolling Polyfill -->
+  <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll@15/dist/smooth-scroll.polyfills.min.js"></script>
+</head>
+  <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script type="text/javascript">
+  (function(){
+    emailjs.init("8eH5-kDuMj6ojIgjc"); // public key
+  })();
+</script>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-logo">
+        <img src="assets/RoyalSeed.gif" alt="Royal Seeds Logo">
+      </div>
+      <div class="loading-spinner">
+        <div class="spinner"></div>
+      </div>
+      <p>Growing Success...</p>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!--navbar-->
+  <div class="menu-icon"><img src="assets/menu.svg" alt="Menu"></div>
+  <nav class="navbar" id="navbar">
+        <div class="logo">
+            <a href="index.html">
+              <img src="assets/logo.svg" alt="Royal Seed Logo" class="logo-dark">
+              <img src="assets/logo_white.png" alt="Royal Seed Logo" class="logo-light">
+            </a>
+        </div>
+      <div class="navbar-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+  <li class="services-dropdown">
+        <a href="/services.html">Services</a>
+        <div class="dropdown-content">
+          <a href="/services.html#finance-sect"><i class="fas fa-chart-line"></i>Financial Management</a>
+          <a href="/services.html#enterprise-sect"><i class="fas fa-building"></i>Enterprise Development</a>
+          <a href="/services.html#learning-sect"><i class="fas fa-graduation-cap"></i>Learning & Development</a>
+          <a href="/services.html#training-sect"><i class="fas fa-users"></i>Training</a>
+        </div>
+      </li>
+          <li><a href="#why" class="nav-link">Why Choose Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+  </nav>
+   
+  <!-- Hero -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <span class="hero-line">Growing Success</span>
+          <span class="hero-line">With Royal Seeds</span>
+        </h1>
+        <p class="hero-subtitle">We cultivate opportunity through innovative consulting solutions that drive sustainable growth and excellence</p>
+        <div class="hero-buttons">
+          <a href="/services.html" class="btn-primary">
+            <span>Explore Services</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span>Get Started</span>
+            <i class="fas fa-play"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Floating Statistics -->
+      <div class="hero-stats">
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Successful Projects</div>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+      
+      <!-- Services Overlay -->
+      <section class="services-overlay" id="services">
+        <div class="container">
+          <div class="services-grid">
+            <a href="/services.html#enterprise-sect" class="service-card" data-aos="fade-up" data-aos-delay="100"> 
+             <div class="service-icon">
+               <img src="assets/enterprise-dev.png" alt="enterprise-dev">
+             </div>
+              <h5>Enterprise Development</h5>
+              <p>Expert strategies to accelerate your business growth and market presence.</p>
+              <div class="service-arrow">
+                <i class="fas fa-arrow-right"></i>
+              </div>
+            </a>
+            <a href="/services.html#learning-sect" class="service-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="service-icon">
+                <img src="assets/learning and development.png" alt="learning">
+              </div>
+              <h5>Learning & Development</h5>
+              <p>Tailored training solutions to unlock your team's full potential.</p>
+              <div class="service-arrow">
+                <i class="fas fa-arrow-right"></i>
+              </div>
+            </a>
+            <a href="/services.html#training-sect" class="service-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="service-icon">
+                <img src="assets/training.png" alt="training">
+              </div>
+              <h5>Professional Training</h5>
+              <p>Comprehensive skill development programs for lasting success.</p>
+              <div class="service-arrow">
+                <i class="fas fa-arrow-right"></i>
+              </div>
+            </a>
+            <a href="services.html#financial-sect" class="service-card" data-aos="fade-up" data-aos-delay="400">
+              <div class="service-icon">
+                <img src="assets/financial management.png" alt="financial">
+              </div>
+              <h5>Financial Management</h5>
+              <p>Strategic financial guidance for sustainable business growth.</p>
+              <div class="service-arrow">
+                <i class="fas fa-arrow-right"></i>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-text">Scroll Down</div>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+<section id="why" class="features-section">
+  <div class="container">
+     <h2>Why Choose Us?</h2>
+  <br>
+    <!-- Timeline nav -->
+    <div class="timeline">
+      <div class="line"></div>
+      <div class="circle active" data-index="0" title="Our Values"></div>
+      <div class="circle"       data-index="1" title="Mission"></div>
+      <div class="circle"       data-index="2" title="Vision"></div>
+    </div>
+    <!-- Labels below the dots -->
+    <div class="labels">
+        <span class="active" data-index="0">Our Values</span>
+        <span data-index="1">Mission</span>
+        <span data-index="2">Vision</span>
+    </div>
+    <!-- Single content slot -->
+    <div class="feature-content">
+      <div class="image-stack">
+        <img src="assets/values.png" alt="values">
+        <img src="assets/vision.png" alt="vision">
+        <img src="assets/mission.png" alt="mission">
+      </div>
+      <div class="feature-text">
+        <p>Excellence: We strive for excellence in all aspects of our services, delivering high-quality solutions tailored to our clients' needs.
+Integrity: We conduct our business with honesty, transparency, and ethical behavior, fostering trust and credibility with our clients and partners.
+Innovation: We embrace innovation and creativity, constantly seeking new and effective ways to add value and drive growth for our clients.
+Collaboration: We believe in the power of collaboration and teamwork, working closely with our clients to achieve shared goals and foster long-term relationships.
+Continuous Improvement: We are committed to continuous learning and improvement, adapting to changes in the business landscape to ensure our clients' success.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!--About Section-->
+<section class="about-us" data-aos="fade-up">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <div class="section-badge">About Royal Seeds</div>
+        <h2>Leading Management Consulting Firm</h2>
+        <p class="about-description">
+          Royal Seed is a premier management consulting firm with deep expertise in business management, learning and development, and financial management. Our diverse team of professionals combines insights from multiple industries to provide comprehensive business development solutions.
+        </p>
+        <div class="about-features">
+          <div class="feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Expert Business Consulting</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Tailored Financial Solutions</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Professional Development Programs</span>
+          </div>
+        </div>
+        <a href="about.html" class="btn-outline">
+          <span>Learn More About Us</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="about-image">
+        <div class="image-container">
+          <img class="about-img" src="assets/thenji.jpg" alt="CEO - Professional Leadership">
+          <div class="image-overlay">
+            <div class="overlay-content">
+              <h4>Expert Leadership</h4>
+              <p>Driving success through proven expertise</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Testimonials Carousel -->
+<section class="testimonials-section" data-aos="fade-up">
+ <div class="container">
+   <div class="section-header">
+     <div class="section-badge">Client Success Stories</div>
+     <h2>What Our Clients Say</h2>
+     <p>Discover how we've helped businesses achieve remarkable growth and success</p>
+   </div>
+   
+  <div class="carousel-wrapper">
+    <div class="carousel">
+    <div class="slides">
+      <div class="slide">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"Royal Seed Enterprise took a proactive leap with the skills gap audit. It pinpointed hidden skill gaps that were affecting efficiency. Now, targeted training has our team flourishing. Thanks for the future-proof workforce!"</p>
+          </div>
+          <div class="client-info">
+            <img src="assets/Bagaka_Logo.png" alt="Bagaka Group">
+            <div class="client-details">
+              <h4>Nolo Mogapi</h4>
+              <span>Bagaka Group</span>
+              <a href="https://bagakagroup.co.za/" class="client-link">Visit Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="slide">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"Royal Seed's training program was a game-changer! Our domestic workers learned fantastic new skills, making our home cleaner and more comfortable. Communication is much clearer now, and they've even surprised me with delicious new dishes."</p>
+          </div>
+          <div class="client-info">
+            <img src="assets/maid4u-logo.png" alt="Maid4U">
+            <div class="client-details">
+              <h4>Lindiwe Shibambo</h4>
+              <span>Maid4U</span>
+              <a href="https://www.maid4u.co.za/" class="client-link">Visit Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="slide">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"Royal Seed Enterprise nurtured our growth. From micro-enterprise, their expertise helped us blossom into a thriving medium-sized business."</p>
+          </div>
+          <div class="client-info">
+            <img src="assets/yellowOwl-logo.jpg" alt="YellowOwl">
+            <div class="client-details">
+              <h4>Thuli Zikalala</h4>
+              <span>YellowOwl Pro</span>
+              <a href="http://yellowowlpro.com" class="client-link">Visit Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="slide">
+        <div class="testimonial-content">
+          <div class="testimonial-text">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"Royal Seed Enterprise provided us with expertise that significantly improved our facilities division's financial performance. We highly recommend them!"</p>
+          </div>
+          <div class="client-info">
+            <img src="assets/propertyze-logo.jpg" alt="Private Properties">
+            <div class="client-details">
+              <h4>Tshepo Molantoa</h4>
+              <span>Private Property</span>
+              <a href="https://www.privateproperty.co.za/" class="client-link">Visit Website</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="carousel-controls">
+      <button class="arrow prev" aria-label="Previous testimonial">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="arrow next" aria-label="Next testimonial">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+    
+    <div class="dots"></div>
+  </div>
+</div>
+</section>
+<!--Contact Us-->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="section-header text-center">
+      <div class="section-badge">Get In Touch</div>
+      <h2>Ready to Transform Your Business?</h2>
+      <p>Let's discuss how we can help you achieve your goals and drive sustainable growth</p>
+    </div>
+    
+    <div class="contact-grid">
+      <div class="contact-form" data-aos="fade-up" data-aos-delay="100">
+        <div class="form-header">
+          <h3>Send us a Message</h3>
+          <p>We'll get back to you within 24 hours</p>
+        </div>
+        
+        <form id="contact-form" class="modern-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            <i class="fas fa-user form-icon"></i>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+            <i class="fas fa-envelope form-icon"></i>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+            <i class="fas fa-tag form-icon"></i>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project or question..." required></textarea>
+            <i class="fas fa-comment form-icon"></i>
+          </div>
+          
+          <button type="submit" class="btn-submit">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+      
+      <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+        <div class="contact-content">
+          <div class="logo-section">
+            <img src="assets/logo.png" alt="Royal Seeds Logo">
+            <h3>Royal Seeds Advisory</h3>
+            <p>Growing success through expert consulting solutions</p>
+          </div>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Visit Our Office</h4>
+                <p>317 Ruimte Road<br>Centurion, 0157<br>South Africa</p>
+                <p>Lower Gwadu A/A<br>Msengeni Location Willowvale<br>5040</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Call Us</h4>
+                <p>+27 73 993 9003<br>+27 12 001 3101</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Email Us</h4>
+                <p>info@theroyalseedsadvisory.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-text">
+                <h4>Business Hours</h4>
+                <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 2:00 PM</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Footer -->
+ <footer class="bg-dark text-white pt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Royal Seeds</h4>
+          <p>Empowering growth through expert services.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h4 class="fw-bold">Follow Us</h4>
+          <ul class="follow-us">
+            <li><a href="faceboom.com"><img src="assets/facebook.svg" alt="facebook"></a></li>
+            <li><a href="#linkedin.com" ><img src="assets/linkedin.svg" alt="linkedin"></a></li>
+            <li><a href="#twitter.com" ><img src="assets/twitter.svg" alt="twitter"></a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3" id="saica">
+             <a href="https://www.saica.org.za/"><img src="assets/saica.svg" alt= "saica logo"></a>
+        </div>
+        <div class="col-md-4 mb-3" id="contactInfo">
+          <h4 class="fw-bold">Contact Us</h4>
+          <p class="mb-1">317 Ruimte RD, Centurion, 0157</p>
+          <p class="mb-1">+27739939003 <br>+27120013101</p>
+          <p>info@theroyalseedsadvisory.com</p>
+        </div>
+      </div>
+      <div class="text-center py-3 small"> &copy; <span id="currentYear"></span> Royal Seeds. All rights reserved.</div>
+      <div class="text-right py-3 small">By TTFA Designs</div>   
+    </div>
+</footer>
+  <!--Footer -->
+  
+  <!-- AOS Animation Library -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <!-- Custom Scripts -->
+  <script src="scripts/htmlFetcher.js"></script>
+  <script src="scripts/whyUs.js"></script>
+  <script src="scripts/aboutImg.js"></script>
+  <script src="scripts/carousel.js"></script>
+
+<script>
+  // Initialize AOS
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true,
+    offset: 100
+  });
+
+  // Loading Screen
+  window.addEventListener('load', function() {
+    const loadingScreen = document.getElementById('loading-screen');
+    setTimeout(() => {
+      loadingScreen.style.opacity = '0';
+      setTimeout(() => {
+        loadingScreen.style.display = 'none';
+      }, 500);
+    }, 1000);
+  });
+
+  // Navbar Scroll Effect
+  window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navbar');
+    const backToTop = document.getElementById('back-to-top');
+    const menuIcon = document.querySelector('.menu-icon');
+    
+    if (window.scrollY > 100) {
+      navbar.classList.add('scrolled');
+      backToTop.classList.add('visible');
+      if (menuIcon) {
+        menuIcon.classList.add('scrolled');
+      }
+    } else {
+      navbar.classList.remove('scrolled');
+      backToTop.classList.remove('visible');
+      if (menuIcon) {
+        menuIcon.classList.remove('scrolled');
+      }
+    }
+  });
+
+  // Smooth Scrolling for Navigation Links
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      const targetSection = document.querySelector(targetId);
+      
+      if (targetSection) {
+        targetSection.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+
+  // Back to Top Button
+  document.getElementById('back-to-top').addEventListener('click', function() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+
+  // Mobile Menu Toggle
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuIcon = document.querySelector('.menu-icon');
+    const navbarMenu = document.querySelector('.navbar-menu');
+
+    menuIcon.addEventListener('click', () => {
+      navbarMenu.classList.toggle('active');
+      menuIcon.classList.toggle('active');
+    });
+
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navbarMenu.classList.remove('active');
+        menuIcon.classList.remove('active');
+      });
+    });
+  });
+
+  // Parallax Effect for Hero Section
+  window.addEventListener('scroll', function() {
+    const scrolled = window.pageYOffset;
+    const heroSection = document.querySelector('.hero-section');
+    const scrollIndicator = document.querySelector('.scroll-indicator');
+    
+    if (heroSection) {
+      const rate = scrolled * -0.5;
+      heroSection.style.transform = `translateY(${rate}px)`;
+    }
+    
+    if (scrollIndicator) {
+      scrollIndicator.style.opacity = Math.max(0, 1 - scrolled / 500);
+    }
+  });
+
+  // Current Year in Footer
+  document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+  // Enhanced Form Submission with Loading State
+  document.getElementById('contact-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    
+    const submitBtn = this.querySelector('.btn-submit');
+    const originalText = submitBtn.innerHTML;
+    
+    // Show loading state
+    submitBtn.innerHTML = '<span>Sending...</span><i class="fas fa-spinner fa-spin"></i>';
+    submitBtn.disabled = true;
+
+    emailjs.sendForm('service_1qww8nq', 'template_crsg4ld', this)
+      .then(function() {
+        // Success state
+        submitBtn.innerHTML = '<span>Message Sent!</span><i class="fas fa-check"></i>';
+        submitBtn.classList.add('success');
+        
+        // Show success message
+        showNotification('Message sent successfully! We\'ll get back to you soon.', 'success');
+        
+        // Reset form
+        document.getElementById('contact-form').reset();
+        
+        // Reset button after delay
+        setTimeout(() => {
+          submitBtn.innerHTML = originalText;
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('success');
+        }, 3000);
+        
+      }, function(error) {
+        // Error state
+        submitBtn.innerHTML = '<span>Try Again</span><i class="fas fa-exclamation-triangle"></i>';
+        submitBtn.classList.add('error');
+        
+        showNotification('Failed to send message. Please try again.', 'error');
+        
+        // Reset button after delay
+        setTimeout(() => {
+          submitBtn.innerHTML = originalText;
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('error');
+        }, 3000);
+      });
+  });
+
+  // Notification System
+  function showNotification(message, type) {
+    const notification = document.createElement('div');
+    notification.className = `notification ${type}`;
+    notification.innerHTML = `
+      <div class="notification-content">
+        <i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle'}"></i>
+        <span>${message}</span>
+      </div>
+    `;
+    
+    document.body.appendChild(notification);
+    
+    // Trigger animation
+    setTimeout(() => notification.classList.add('show'), 100);
+    
+    // Remove notification
+    setTimeout(() => {
+      notification.classList.remove('show');
+      setTimeout(() => notification.remove(), 300);
+    }, 5000);
+  }
+
+  // Scroll Animations for Statistics
+  const observerOptions = {
+    threshold: 0.5,
+    rootMargin: '0px 0px -100px 0px'
+  };
+
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const statNumber = entry.target.querySelector('.stat-number');
+        if (statNumber && !statNumber.classList.contains('animated')) {
+          animateCounter(statNumber);
+          statNumber.classList.add('animated');
+        }
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.stat-card').forEach(card => {
+    statsObserver.observe(card);
+  });
+
+  // Counter Animation Function
+  function animateCounter(element) {
+    const target = parseInt(element.textContent);
+    const isPercentage = element.textContent.includes('%');
+    const increment = target / 50;
+    let current = 0;
+    
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      element.textContent = Math.floor(current) + (isPercentage ? '%' : '+');
+    }, 40);
+  }
+</script>
+</body>
+</html>
